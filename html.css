@@ -1,0 +1,369 @@
+* {
+      /* display: flex; */
+  flex-wrap: wrap;
+  justify-content: space-around;
+    
+}
+header {
+    background-image: url(mainpage.jpg);
+    height: 90vh;
+    width: 100%;
+    background-size: cover;
+}
+
+.navbar {
+    /* height: 12vh; */
+    background-color: #f3e6cf;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    color: #3e2c23;
+
+}
+
+#logo {
+    color: rgb(9, 8, 8);
+    font-size: x-large;
+    margin-left: 50px;
+}
+
+.option {
+    display: flex;
+    font-size: small;
+    font-weight: 800;
+    margin-left: 15%;
+    margin-right: 10%;
+    cursor: pointer;
+}
+
+#opt1::after {
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: -5px;
+    background: #8B5E3C;
+    transition: width 0.3s ease;
+    text-shadow: 0px 5px 25px;
+}
+
+#opt1:hover::after {
+    width: 100%;
+    text-shadow: 0px 5px 25px;
+
+}
+
+#opt1 {
+    margin-left: 50px;
+    position: relative;
+}
+
+.orderbar button {
+    color: #faf3e0;
+    background-color: #6b3e26;
+    font-size: medium;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    height: 40px;
+    width: 150px;
+    border-radius: 30px;
+    box-shadow: 0px 5px 25px;
+    border: none;
+
+}
+.navbarhead2{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    position: relative;
+}
+
+.navbar2 {
+    background-color: #f7efe4;
+    /* width: 500px; */
+    /* height: 350px; */
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    flex-wrap: wrap;
+    /* margin-left: 35%; */
+    margin-top: 5%;
+    opacity: 0.9;
+    padding: 20px;
+
+
+}
+
+.imginfo {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+}
+
+.firstopt {
+    color: #7a6b5a;
+    text-align: center;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    letter-spacing: 3px;
+}
+
+.secondopt {
+    /* color: #3e2c23; */
+    color: rgb(9, 8, 8);
+    text-align: center;
+    /* font-weight: 800; */
+    font-size: 50px;
+
+}
+
+.orderbar2 {
+    color: #faf3e0;
+    background-color: #6b3e26;
+    font-size: medium;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    height: 30px;
+    width: 150px;
+    border-radius: 30px;
+    box-shadow: 0px 5px 25px;
+    border: none;
+    margin-top: 50px;
+}
+
+main {
+    background-color: #EDE3D7;
+
+}
+
+.desc1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+
+}
+
+
+.mainopt1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 25px;
+    color: #3e2c23;
+    letter-spacing: -1px;
+    text-align: center;
+
+
+}
+
+.mainopt1::before {
+    content: "🥐";
+    display: flex;
+    justify-content: center;
+}
+
+.mainopt2 {
+    color: #7a6b5a;
+    text-align: center;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    letter-spacing: 3px;
+    font-size: small;
+}
+
+.mainbar {
+    display: flex;
+    justify-content: center;
+
+}
+
+.bar1 {
+    width: 350px;
+    /* height: 500px; */
+    background-color: #f7efe4;
+    margin-left: 20px;
+    margin-top: 20px;
+    padding-bottom: 20px;
+}
+
+#barimg {
+    width: 100%;
+    height: 300px;
+    transition: transform 0.4s ease;
+
+}
+
+#barimg:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(60, 47, 47, 0.2);
+}
+
+#barhead {
+    text-align: center;
+    font-weight: 800;
+    font-family: 'Montserrat', sans-serif;
+    color: #3e2c23;
+    letter-spacing: -1px;
+}
+
+#bar1desc {
+    color: #7a6b5a;
+    text-align: center;
+    font-size: x-small;
+    letter-spacing: 1px;
+    padding-left: 10px;
+    padding-right: 10px;
+
+}
+
+.bar1view {
+    color: #faf3e0;
+    background-color: #6b3e26;
+    font-size: medium;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    height: 40px;
+    width: 130px;
+    border-radius: 30px;
+    box-shadow: 0px 5px 25px;
+    border: none;
+    margin-top: 20px;
+    margin-left: 30%;
+}
+
+.mainbar2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f7efe4;
+    margin-top: 80px;
+}
+
+#visit1 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    color: #3e2c23;
+    font-size: larger;
+    letter-spacing: -1px;
+    padding-bottom: 5px;
+
+}
+
+#visit2 {
+    color: #7a6b5a;
+    letter-spacing: 1px;
+    padding-bottom: 10px;
+    font-size: smaller;
+}
+
+.visitus {
+    color: #faf3e0;
+    background-color: #6b3e26;
+    font-size: medium;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    height: 30px;
+    width: 180px;
+    border-radius: 30px;
+    box-shadow: 0px 5px 25px;
+    border: none;
+    margin-top: 30px;
+}
+
+.descimgsec {
+    margin-left: 100px;
+    display: flex;
+    align-items: center;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+#descimg1 {
+    width: 250px;
+    height: 250px;
+    margin-right: 10px;
+}
+
+#descimg2 {
+    width: 150px;
+    height: 250px;
+}
+
+.mainbar3 {
+    padding-top: 40px;
+    padding-bottom: 50px;
+}
+
+.imgbar1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.img1 {
+    height: 300px;
+    width: 330px;
+    margin-right: 10px;
+}
+
+.img2 {
+    width: 410px;
+    height: 300px;
+}
+
+#imgdesc1 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    color: #3e2c23;
+    font-size: larger;
+    letter-spacing: -1px;
+    text-align: center;
+
+
+}
+
+#imgdesc2 {
+    color: #7a6b5a;
+    text-justify: distribut;
+    letter-spacing: 4px;
+    padding-bottom: 10px;
+    font-size: 15px;
+    padding: 10px;
+}
+
+.imgdesc {
+    display: flexbox;
+    justify-content: center;
+    width: 410px;
+    /* height: 400px; */
+    background-color: #f7efe4;
+}
+
+.visitus,
+.bar1view,
+.orderbar2,
+.orderbar button {
+    cursor: pointer;
+    transition: transform background-color 0.3 ease;
+}
+
+.visitus:hover,
+.bar1view:hover,
+.orderbar2:hover,
+.orderbar button:hover {
+    background-color: #CFA97E;
+    color: #3C2F2F;
+    Box-shadow: 0 4px 8px rgba(139, 94, 60, 0.3);
+    transform: scale(1.15);
+    transition: all 0.3s ease-in-out;
+}
+@media screen and (max-width:1260px) {
+    .navbar {
+    flex-direction: column;
+    padding: 20px;
+}
+    
+}
